@@ -1,0 +1,6 @@
+/**
+ * Scanner
+ */
+public class Scanner {
+
+}
